@@ -8,7 +8,7 @@ import java.io.*;
 
 @WebServlet("/login")
 public class LoginServlet extends HttpServlet {
-    private static final String FILE_PATH = "C:/Users/LOQ/Desktop/done one/doneone/data/users.txt";
+    private static final String FILE_PATH = "C:\\Users\\User\\OneDrive - Sri Lanka Institute of Information Technology\\Desktop\\BikeRenting-RideSharing\\Data\\users.txt";
 
     @Override
     protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {

@@ -11,7 +11,7 @@ import java.util.*;
 
 @WebServlet("/bike")
 public class BikeServlet extends HttpServlet {
-    private static final String FILE_PATH = "C:/Users/LOQ/Desktop/done one/doneone/data/bikes.txt";
+    private static final String FILE_PATH = "C:\\Users\\User\\OneDrive - Sri Lanka Institute of Information Technology\\Desktop\\BikeRenting-RideSharing\\Data\\bikes.txt";
 
     // 🧾 Load all bikes
     public static List<Bike> loadBikes(String filePath) {

@@ -2,7 +2,7 @@
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
 <%@ page import="java.util.*, model.Bike, servlet.BikeServlet" %>
 <%
-    String filePath = "C:/Users/LOQ/Desktop/done one/doneone/data/bikes.txt";
+    String filePath = "C:\\Users\\User\\OneDrive - Sri Lanka Institute of Information Technology\\Desktop\\BikeRenting-RideSharing\\Data\\bikes.txt";
     List<Bike> bikeList = BikeServlet.loadBikes(filePath);
 
     String editId = request.getParameter("id");

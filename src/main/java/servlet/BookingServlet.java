@@ -12,8 +12,8 @@ import java.util.*;
 
 @WebServlet("/booking")
 public class BookingServlet extends HttpServlet {
-    private static final String BIKE_FILE = "C:/Users/LOQ/Desktop/done one/doneone/data/bikes.txt";
-    private static final String BOOKING_FILE = "C:/Users/LOQ/Desktop/done one/doneone/data/booking_and_payment.txt";
+    private static final String BIKE_FILE = "C:\\Users\\User\\OneDrive - Sri Lanka Institute of Information Technology\\Desktop\\BikeRenting-RideSharing\\Data\\bikes.txt";
+    private static final String BOOKING_FILE = "C:\\Users\\User\\OneDrive - Sri Lanka Institute of Information Technology\\Desktop\\BikeRenting-RideSharing\\Data\\booking_and_payment.txt";
 
     // ✅ Handle new booking or update
     @Override
